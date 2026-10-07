@@ -1,8 +1,20 @@
 # Hi, I'm Sarun Saji 👋
 
-Software Developer — Backend & AI specializing in Python, Django, FastAPI, and Android Kotlin. Passionate about building AI-integrated mobile experiences and production-grade backend systems.
+Software Developer — Backend & AI specializing in Python, Django, FastAPI, and Android Kotlin. I build AI agents and the backends they run on: MCP servers, secure tool integrations, and production-grade APIs.
 
-📍 Aalborg, Denmark | Open to Backend, Mobile AI, and AI Automation roles
+📍 Aalborg, Denmark | 💼 Software Developer, Full Stack Intern at **Spotipo**
+
+---
+
+## 💼 Currently: Spotipo — Software Developer, Full Stack Intern
+
+Spotipo is a guest WiFi and analytics SaaS for venues. I work on the backend and AI platform team in Aalborg (since 09/2026).
+
+- Built Spotipo's **MCP connector** from scratch, so AI assistants such as Claude and Codex can query a venue's WiFi analytics in plain language — read only and scoped to each customer's own account.
+- Turned the Flask app into an **OAuth 2.1 authorisation server** (PKCE, dynamic client registration, refresh-token rotation with reuse detection, rate limiting), so AI clients connect without manual API keys.
+- Built 6 analytics tools on the existing dashboard service and redesigned them to return complete data in a single call after testing with real AI clients showed the assistant answering from partial results; added audit logging and Sentry monitoring.
+
+**Stack:** Python, Flask, SQLAlchemy, MySQL, ClickHouse, Redis, MCP Python SDK, authlib, Docker, nginx, Google Cloud, Sentry
 
 ---
 
@@ -203,14 +215,14 @@ Core interests:
 - Firebase Authentication
 
 ### Backend & Languages
-- **Python** — FastAPI, Django, Flask
+- **Python** — FastAPI, Django, Flask, SQLAlchemy, Celery
 - Pandas (Excel/data processing pipelines)
 - JavaScript (integrations)
-- PostgreSQL, TimescaleDB, MySQL, Firestore
+- PostgreSQL, TimescaleDB, MySQL, ClickHouse, Redis, Firestore
 
 ### AI & ML
+- **AI agents & MCP**: Model Context Protocol servers, tool design for LLM clients, OAuth 2.1 for agent access
 - Google Gemini (multimodal)
-- ElevenLabs Voice Cloning & TTS
 - LangChain, ChromaDB, Ollama
 - RAG pipelines, embeddings, local LLMs
 
@@ -222,7 +234,8 @@ Core interests:
 ### Automation & DevOps
 - n8n (automation workflows)
 - Docker, Linux, Nginx
-- Deployment: self-managed VPS, AWS (EC2, S3), Gunicorn
+- Deployment: self-managed VPS, Google Cloud, AWS (EC2, S3), Gunicorn
+- Observability: structured logging, audit trails, Sentry
 - **CI/CD**: GitHub Actions pipelines — automated test → Docker build → SSH deploy on push to `main` (actions pinned to commit SHAs for supply-chain safety)
 - Git & GitHub
 
@@ -231,7 +244,7 @@ Core interests:
 ## Projects
 
 - **[Danish Power Data Pipeline](https://github.com/SarunSaji31/danish-power-data-pipeline)** — Production energy-market ETL: Dagster + TimescaleDB ingesting 31.8M rows of Danish electricity data, live Plotly Dash analytics + daily Telegram briefing, full CI/CD — [etl.sarunsaji.com](https://etl.sarunsaji.com)
-- **Voxly AI Keyboard** — Voice-powered Android keyboard in 22 languages, live on Google Play (Kotlin custom IME + FastAPI + Play Billing) — [Play Store](https://play.google.com/store/apps/details?id=com.ss.voxly) · [voxlykeys.com](https://voxlykeys.com)
+- **Voxly AI Keyboard** — Voice-powered Android keyboard in 24 languages, live on Google Play (Kotlin custom IME + FastAPI + Play Billing) — [Play Store](https://play.google.com/store/apps/details?id=com.ss.voxly) · [voxlykeys.com](https://voxlykeys.com)
 - **Personal RAG System** — Self-hosted document Q&A (Gemini + ChromaDB) — [rag.sarunsaji.com](https://rag.sarunsaji.com)
 - **Portfolio Site** — Django 6 site with a full **CI/CD pipeline** (GitHub Actions: test → auto-deploy), Docker, and a strict CSP — [sarunsaji.com](https://www.sarunsaji.com)
 - **EKSTM** — Django-based Staff Transport Management System for Emirates (duty cards, OTP analytics, fleet tracking, Google Drive document profiles)
@@ -243,8 +256,9 @@ Core interests:
 
 ## Career Focus
 
-Actively seeking opportunities as:
+Interested in roles such as:
 
+- **AI Agent Developer** (MCP servers, agentic systems, LLM integrations)
 - **Backend Developer** (Python / FastAPI / Django)
 - **Data Engineer** (Python / Dagster / TimescaleDB / SQL)
 - **Mobile AI Developer** (Android / Kotlin + AI)
