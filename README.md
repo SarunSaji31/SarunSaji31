@@ -2,10 +2,9 @@
 
 Full Stack Developer in Aalborg, Denmark · Python, Kotlin, AI integrations
 
-- 🔧 **Now:** Full Stack Developer at [Spotipo](https://www.spotipo.com), where I built the production MCP server that lets customers query their WiFi data from Claude and ChatGPT
-- 📱 **Side project:** [Voxly AI Keyboard](https://play.google.com/store/apps/details?id=com.ss.voxly), a voice keyboard for Android in 24 languages, live on Google Play. I built and run all of it myself
-- 🧠 **ML:** an on-device next-word model in PyTorch (~10M parameters, ~8 ms per keystroke) and a LightGBM model that forecasts Danish power prices
-- 🌍 Seven years in Dubai building backend systems before moving to Denmark
+I work as a full stack developer at [Spotipo](https://www.spotipo.com), where I built the production MCP server that lets customers query their WiFi data from Claude and ChatGPT. Before moving to Denmark I spent seven years in Dubai building backend systems.
+
+Outside work I build and run [Voxly AI Keyboard](https://play.google.com/store/apps/details?id=com.ss.voxly) on my own. It's a voice keyboard for Android in 24 languages, live on Google Play. I also enjoy the ML side of things: I trained an on-device next-word model in PyTorch (about 10M parameters, around 8 ms per keystroke) and a LightGBM model that forecasts Danish power prices.
 
 ## Spotipo
 
